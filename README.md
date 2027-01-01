@@ -57,8 +57,20 @@ python main.py
 The current development entry point uses `employee_demo.db`. **Do not use demo data as real employee records.** The database file is intentionally excluded from version control. First-run setup and the required schema should be checked before using a fresh local database.
 
 ## Screenshots
+## Application Screenshots
 
-Screenshots of the dashboard and key modules can be added here later. Use sample data only, never real employee or salary information.
+### Dashboard
+![Employee Management Dashboard](screenshots/dashboard.png)
+
+### Employees Management
+![Employees Management](screenshots/employees.png)
+
+### Reports Management
+![Reports Management](screenshots/reports.png)
+
+### System Settings
+![System Settings](screenshots/settings.png)
+
 
 ## Development status
 
